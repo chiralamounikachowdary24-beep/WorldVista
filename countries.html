@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Countries</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<button class="back-btn" onclick="history.back()">⬅ Back</button>
+<button class="logout-btn" onclick="logout()" style="position: absolute; top: 8px; right: 8px; background: red; padding: 10px 30px; border: none; border-radius: 5px; color: white; cursor: pointer; font-size: 16px; width: auto; white-space: nowrap;">Logout</button>
+
+<h2>Choose Your Destination</h2>
+<div id="countryList" class="grid"></div>
+
+<script src="js/data.js"></script>
+<script src="js/countries.js"></script>
+<script>
+function logout() {
+  localStorage.clear();
+  window.location.href = "index.html";
+}
+</script>
+</body>
+</html>
